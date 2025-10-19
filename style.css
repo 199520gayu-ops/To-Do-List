@@ -1,0 +1,10 @@
+/* Custom Styles for Task Completion */
+.task-text.completed {
+    text-decoration: line-through;
+    color: #6c757d !important; /* text-muted color for completed tasks */
+}
+
+/* Optional: Slight hover effect on list items for better interactivity */
+.list-group-item:hover {
+    background-color: #f8f9fa; 
+}
